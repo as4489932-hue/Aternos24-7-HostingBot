@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "ONE_PIECE",
   "bot-account": {
-    "username": "imgonnacream",
+    "username": "ONE_PIECE",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "FHAAAAASMP.aternos.me",
+    "port": 23880,
     "version": "",
     "try-creative": false
   },
@@ -59,7 +59,7 @@
     },
     "random-jump": {
       "enabled": true,
-      "interval": 10000
+      "interval": 1000
     }
   },
   "modules": {
